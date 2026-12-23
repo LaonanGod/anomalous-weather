@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-23 01:46:21",
-  "forecastDate": "2026年12月23日",
+  "generatedAt": "2026-12-24 01:39:50",
+  "forecastDate": "2026年12月24日",
   "timezone": "Asia/Shanghai",
   "source": "Open-Meteo Forecast API",
   "regions": [
     {
       "name": "北京",
       "displayName": "北京",
-      "weather": "多云间晴",
-      "temp": "-7–4",
+      "weather": "阴",
+      "temp": "-5–0",
       "tempLabel": "最低 / 最高温",
-      "icon": "partly",
+      "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "上海",
       "displayName": "上海",
-      "weather": "毛毛雨",
-      "temp": "5–12",
+      "weather": "降雨",
+      "temp": "5–10",
       "tempLabel": "最低 / 最高温",
       "icon": "rain",
       "anomaly": false
@@ -25,17 +25,17 @@
     {
       "name": "广州",
       "displayName": "广州",
-      "weather": "阴",
-      "temp": "12–21",
+      "weather": "毛毛雨",
+      "temp": "14–17",
       "tempLabel": "最低 / 最高温",
-      "icon": "cloud",
+      "icon": "rain",
       "anomaly": false
     },
     {
       "name": "深圳",
       "displayName": "深圳",
       "weather": "阴",
-      "temp": "14–24",
+      "temp": "16–24",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -43,17 +43,17 @@
     {
       "name": "成都",
       "displayName": "成都",
-      "weather": "大致晴朗",
-      "temp": "1–11",
+      "weather": "阴",
+      "temp": "2–11",
       "tempLabel": "最低 / 最高温",
-      "icon": "sun",
+      "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "重庆",
       "displayName": "重庆",
       "weather": "阴",
-      "temp": "7–12",
+      "temp": "6–11",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -62,7 +62,7 @@
       "name": "武汉",
       "displayName": "武汉",
       "weather": "阴",
-      "temp": "4–11",
+      "temp": "6–9",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -71,7 +71,7 @@
       "name": "西安",
       "displayName": "西安",
       "weather": "阴",
-      "temp": "-3–6",
+      "temp": "-2–7",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -79,44 +79,44 @@
     {
       "name": "南京",
       "displayName": "南京",
-      "weather": "阴",
-      "temp": "2–9",
+      "weather": "毛毛雨",
+      "temp": "2–8",
       "tempLabel": "最低 / 最高温",
-      "icon": "cloud",
+      "icon": "rain",
       "anomaly": false
     },
     {
       "name": "杭州",
-      "displayName": "杭乱码",
-      "weather": "空洞云",
-      "temp": "3–10",
-      "tempLabel": "当地预报温度",
-      "icon": "hollowCloud",
-      "anomaly": true
+      "displayName": "杭州",
+      "weather": "毛毛雨",
+      "temp": "5–8",
+      "tempLabel": "最低 / 最高温",
+      "icon": "rain",
+      "anomaly": false
     },
     {
       "name": "天津",
       "displayName": "天津",
       "weather": "阴",
-      "temp": "-5–4",
+      "temp": "-3–4",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "苏州",
-      "displayName": "苏州",
-      "weather": "毛毛雨",
+      "displayName": "苏■■■",
+      "weather": "太阳风暴",
       "temp": "4–9",
-      "tempLabel": "最低 / 最高温",
-      "icon": "rain",
-      "anomaly": false
+      "tempLabel": "当地预报温度",
+      "icon": "solarStorm",
+      "anomaly": true
     },
     {
       "name": "郑州",
       "displayName": "郑州",
       "weather": "阴",
-      "temp": "0–8",
+      "temp": "-1–6",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -125,7 +125,7 @@
       "name": "长沙",
       "displayName": "长沙",
       "weather": "毛毛雨",
-      "temp": "4–9",
+      "temp": "5–8",
       "tempLabel": "最低 / 最高温",
       "icon": "rain",
       "anomaly": false
@@ -133,71 +133,71 @@
     {
       "name": "合肥",
       "displayName": "合肥",
-      "weather": "阴",
-      "temp": "2–11",
+      "weather": "毛毛雨",
+      "temp": "3–8",
       "tempLabel": "最低 / 最高温",
-      "icon": "cloud",
+      "icon": "rain",
       "anomaly": false
     },
     {
       "name": "济南",
-      "displayName": "屯屯屯济南",
-      "weather": "太阳风暴",
-      "temp": "0–7",
-      "tempLabel": "当地预报温度",
-      "icon": "solarStorm",
-      "anomaly": true
-    },
-    {
-      "name": "青岛",
-      "displayName": "青岛",
-      "weather": "雾",
-      "temp": "0–9",
-      "tempLabel": "最低 / 最高温",
-      "icon": "fog",
-      "anomaly": false
-    },
-    {
-      "name": "沈阳",
-      "displayName": "沈阳",
+      "displayName": "济南",
       "weather": "阴",
-      "temp": "-11–-1",
+      "temp": "-2–4",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
     },
     {
+      "name": "青岛",
+      "displayName": "青岛",
+      "weather": "阴",
+      "temp": "0–5",
+      "tempLabel": "最低 / 最高温",
+      "icon": "cloud",
+      "anomaly": false
+    },
+    {
+      "name": "沈阳",
+      "displayName": "沈阳????",
+      "weather": "酸雨",
+      "temp": "-14–-6",
+      "tempLabel": "当地预报温度",
+      "icon": "acidRain",
+      "anomaly": true
+    },
+    {
       "name": "大连",
       "displayName": "大连",
-      "weather": "雾",
-      "temp": "-2–5",
+      "weather": "阴",
+      "temp": "-4–1",
       "tempLabel": "最低 / 最高温",
-      "icon": "fog",
+      "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "长春",
       "displayName": "长春",
-      "weather": "阴",
-      "temp": "-14–-4",
+      "weather": "降雪",
+      "temp": "-17–-8",
       "tempLabel": "最低 / 最高温",
-      "icon": "cloud",
+      "icon": "snow",
       "anomaly": false
     },
     {
       "name": "哈尔滨",
       "displayName": "哈尔滨",
-      "weather": "阴",
-      "temp": "-19–-9",
+      "weather": "降雪",
+      "temp": "-24–-13",
       "tempLabel": "最低 / 最高温",
-      "icon": "cloud",
+      "icon": "snow",
       "anomaly": false
     },
     {
       "name": "石家庄",
       "displayName": "石家庄",
       "weather": "阴",
-      "temp": "-5–5",
+      "temp": "-2–4",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -206,25 +206,25 @@
       "name": "太原",
       "displayName": "太原",
       "weather": "阴",
-      "temp": "-6–5",
+      "temp": "-4–5",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "呼和浩特",
-      "displayName": "呼ERROR？？和浩特",
-      "weather": "空洞云",
-      "temp": "-20–-10",
-      "tempLabel": "当地预报温度",
-      "icon": "hollowCloud",
-      "anomaly": true
+      "displayName": "呼和浩特",
+      "weather": "降雪",
+      "temp": "-16–-9",
+      "tempLabel": "最低 / 最高温",
+      "icon": "snow",
+      "anomaly": false
     },
     {
       "name": "兰州",
       "displayName": "兰州",
       "weather": "阴",
-      "temp": "-11–0",
+      "temp": "-9–-3",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -232,17 +232,17 @@
     {
       "name": "西宁",
       "displayName": "西宁",
-      "weather": "多云间晴",
-      "temp": "-16–-1",
+      "weather": "降雪",
+      "temp": "-14–-8",
       "tempLabel": "最低 / 最高温",
-      "icon": "partly",
+      "icon": "snow",
       "anomaly": false
     },
     {
       "name": "银川",
       "displayName": "银川",
       "weather": "阴",
-      "temp": "-14–-2",
+      "temp": "-14–-3",
       "tempLabel": "最低 / 最高温",
       "icon": "cloud",
       "anomaly": false
@@ -250,17 +250,17 @@
     {
       "name": "乌鲁木齐",
       "displayName": "乌鲁木齐",
-      "weather": "降雪",
-      "temp": "-20–-10",
+      "weather": "大致晴朗",
+      "temp": "-22–-13",
       "tempLabel": "最低 / 最高温",
-      "icon": "snow",
+      "icon": "sun",
       "anomaly": false
     },
     {
       "name": "拉萨",
       "displayName": "拉萨",
       "weather": "多云间晴",
-      "temp": "3–13",
+      "temp": "1–12",
       "tempLabel": "最低 / 最高温",
       "icon": "partly",
       "anomaly": false
@@ -268,17 +268,17 @@
     {
       "name": "昆明",
       "displayName": "昆明",
-      "weather": "毛毛雨",
-      "temp": "7–18",
+      "weather": "阴",
+      "temp": "7–21",
       "tempLabel": "最低 / 最高温",
-      "icon": "rain",
+      "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "贵阳",
       "displayName": "贵阳",
       "weather": "毛毛雨",
-      "temp": "2–8",
+      "temp": "3–4",
       "tempLabel": "最低 / 最高温",
       "icon": "rain",
       "anomaly": false
@@ -286,29 +286,29 @@
     {
       "name": "南宁",
       "displayName": "南宁",
-      "weather": "毛毛雨",
-      "temp": "12–15",
+      "weather": "阴",
+      "temp": "12–17",
       "tempLabel": "最低 / 最高温",
-      "icon": "rain",
+      "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "福州",
       "displayName": "福州",
-      "weather": "多云间晴",
-      "temp": "11–23",
+      "weather": "阴",
+      "temp": "15–20",
       "tempLabel": "最低 / 最高温",
-      "icon": "partly",
+      "icon": "cloud",
       "anomaly": false
     },
     {
       "name": "厦门",
-      "displayName": "屯屯屯厦门",
-      "weather": "酸雨",
-      "temp": "12–23",
-      "tempLabel": "当地预报温度",
-      "icon": "acidRain",
-      "anomaly": true
+      "displayName": "厦门",
+      "weather": "雾",
+      "temp": "15–24",
+      "tempLabel": "最低 / 最高温",
+      "icon": "fog",
+      "anomaly": false
     }
   ]
 }
